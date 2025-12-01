@@ -1,0 +1,27 @@
+{
+    "ResponseMetadata": {
+        "RequestId": "975Cb26UXif8bONz4hTOZvYMRrz2QNWBvGjJTnIRKXdKunSBGuVl",
+        "HTTPStatusCode": 200,
+        "HTTPHeaders": {
+            "etag": "d41d8cd98f00b204e9800998ecf8427e",
+            "last-modified": "Mon, 01 Dec 2025 09:44:03 GMT",
+            "content-length": "0",
+            "x-amz-sdk-checksum-algorithm": "SHA256",
+            "x-amz-checksum-sha256": "hej",
+            "content-type": "binary/octet-stream",
+            "x-amz-content-sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "accept-ranges": "bytes",
+            "x-amzn-requestid": "975Cb26UXif8bONz4hTOZvYMRrz2QNWBvGjJTnIRKXdKunSBGuVl"
+        },
+        "ChecksumAlgorithm": "sha256",
+        "RetryAttempts": 0
+    },
+    "AcceptRanges": "bytes",
+    "LastModified": "2025-12-01 09:44:03",
+    "ContentLength": 0,
+    "ETag": "d41d8cd98f00b204e9800998ecf8427e",
+    "ChecksumSHA256": "0a3666a0710c08aa6d0de92ce72beeb5b93124cce1bf3701c9d6cdeb543cb73e",
+    "ContentType": "binary/octet-stream",
+    "Metadata": {},
+    "Body": "<botocore.httpchecksum.StreamingChecksumBody object at 0x000001C0669C1690>"
+}
