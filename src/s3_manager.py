@@ -45,7 +45,7 @@ class S3:
                 return False
             if response['ChecksumSHA256'] != checksum:
                 return False
-            return response['Body']
+            return response['Body'].read()
         except botocore.exceptions.ClientError as e:
             print(e)
             return False

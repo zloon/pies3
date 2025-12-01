@@ -1,9 +1,9 @@
 import os
 import hashlib
 
-class LocalStorage:
+class FileManager:
     '''
-    Local storage client for reading and writing files
+    File manager for reading and writing files
     '''
 
     def __init__(self, directory_path: str):
@@ -36,26 +36,7 @@ class LocalStorage:
         return checksum.hexdigest()
 
     def put_file(self, filename: str, content: bytes, subdirectory: str = '') -> bool:
-        '''
-        Puts a file in the local storage
-        '''
-        file_path = self.__get_path(filename, subdirectory)
-        try:
-            with open(file_path, 'wb') as file:
-                file.write(content)
-        except Exception as e:
-            raise e
-
-        return True
+        pass # TODO
 
     def delete_file(self, filename: str, subdirectory: str) -> bool:
-        '''
-        Deletes a file from the local storage
-        '''
-        file_path = self.__get_path(filename, subdirectory)
-        try:
-            os.remove(file_path)
-        except Exception as e:
-            raise e
-
-        return True
+        pass # TODO

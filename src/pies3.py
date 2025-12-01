@@ -1,7 +1,7 @@
 class PieS3:
 
-    def __init__(self):
-        self.local_storage = LocalStorage()
+    def __init__(self, file_manager: FileManager):
+        self.file_manager = file_manager
         self.s3 = S3()
         self.encrypt = Encrypt()
 

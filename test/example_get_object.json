@@ -20,7 +20,7 @@
     "LastModified": "2025-12-01 09:44:03",
     "ContentLength": 0,
     "ETag": "d41d8cd98f00b204e9800998ecf8427e",
-    "ChecksumSHA256": "0a3666a0710c08aa6d0de92ce72beeb5b93124cce1bf3701c9d6cdeb543cb73e",
+    "ChecksumSHA256": "hej",
     "ContentType": "binary/octet-stream",
     "Metadata": {},
     "Body": "<botocore.httpchecksum.StreamingChecksumBody object at 0x000001C0669C1690>"
